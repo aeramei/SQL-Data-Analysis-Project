@@ -3,7 +3,7 @@ Spotify SQL analysis with 15 practice queries and data insights
 
 ## Spotify SQL Analysis Project
 <img width="1872" height="976" alt="Image" src="https://github.com/user-attachments/assets/43ddb34c-5e2a-482f-a4e2-d8f20659f913" />
-This project showcases my SQL skills by analyzing a Spotify dataset from Kaggle using PostgreSQL in pgAdmin 4. The focus is on data cleaning, exploration, and query practice to extract meaningful insights from music data. You can see my SQL code file <a href="https://github.com/khinezinthant-DA/SQL-Data-Analysis-Project-1/blob/main/SQL%20file.sql"> here </a>. 
+This project showcases my SQL skills by analyzing a Spotify dataset from Kaggle using PostgreSQL in pgAdmin 4. The focus is on data cleaning, exploration, and query practice to extract meaningful insights from music data. You can see my SQL code file <a href="[https://github.com/khinezinthant-DA/SQL-Data-Analysis-Project-1/blob/main/SQL%20file.sql](https://github.com/aeramei/SQL-Data-Analysis-Project/blob/master/SQL%20file.sql)"> here </a>. 
 
 ## Tools & Technologies
 - PostgreSQL (pgAdmin 4)
